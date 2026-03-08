@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">NuShortener</string>
+    <string name="action_shorten">Shorten</string>
+    <string name="recently_shortened_urls">Recently shortened URLs</string>
+    <string name="url_input_placeholder">https://example.com</string>
+    <string name="action_copy_url">Copy short URL</string>
+    <string name="msg_copied_to_clipboard">Copied to clipboard</string>
+    <string name="error_empty_url">Please enter a URL</string>
+    <string name="error_invalid_url">Invalid URL</string>
+    <string name="error_something_went_wrong">Something went wrong, try again later.</string>
+</resources>
